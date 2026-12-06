@@ -1,0 +1,14 @@
+# Credenciales de la base de datos (usar config.example.php como plantilla)
+CodigoFuente/config/config.php
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Entregables generados que no van al repositorio
+*.zip
+*.rar
+Documentacion/*.mp4
