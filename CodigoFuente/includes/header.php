@@ -22,6 +22,7 @@ $menuAdmin = [
     'libros'          => ['Libros', 'admin/libros.php'],
     'areas'           => ['Áreas', 'admin/areas.php'],
     'recomendaciones' => ['Recomendaciones', 'admin/recomendaciones.php'],
+    'cuenta'          => ['Mi cuenta', 'admin/cuenta.php'],
 ];
 $menu = $esAdmin ? $menuAdmin : $menuPublico;
 ?>
